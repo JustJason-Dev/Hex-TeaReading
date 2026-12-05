@@ -1,0 +1,29 @@
+*{box-sizing:border-box}body{margin:0;background:transparent;color:#eadbc5;font:16px Georgia,serif;display:grid;place-items:center;height:100vh} [hidden]{display:none!important}main{width:min(var(--size,850px),92vw);max-height:90vh;overflow:auto;padding:28px;background:#211b29;border:1px solid #a68b62;border-radius:16px;box-shadow:0 12px 50px #0008;text-align:center}small,footer{letter-spacing:3px;color:#c2a77d}h1{font-size:34px;margin:10px}p{line-height:1.45}nav,aside{display:flex;justify-content:center;gap:10px;margin:18px 0}button,input{padding:12px;background:#382b43;color:#f2e4cf;border:1px solid #947e60;border-radius:6px;font:inherit}button{cursor:pointer}button:hover{background:#584168}#results{display:flex;gap:12px;justify-content:center}article{flex:1;max-width:350px;background:#2d2334;padding:14px;border-radius:10px}article img{width:100%;max-width:220px;border-radius:50%}article h2{margin:8px}article p{font-size:15px}footer{font-size:11px;margin-top:20px}#notice{color:#d7b8e9}input{width:170px}
+/* Soft swirling tie-dye theme */
+body{color:#382b4b}main{position:relative;isolation:isolate;background:#e9d8f1;border:1px solid #fff9;border-radius:24px;box-shadow:0 12px 50px #20152e55;}
+main::before{content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(ellipse at 12% 14%,#ffd4dc 0%,transparent 48%),radial-gradient(ellipse at 86% 12%,#c2e6fa 0%,transparent 45%),radial-gradient(ellipse at 85% 85%,#c7f0df 0%,transparent 46%),radial-gradient(ellipse at 10% 90%,#ffddbd 0%,transparent 48%),repeating-conic-gradient(from 35deg at 48% 48%,#e4c8f2 0deg,#f9d2e5 35deg,#ffe1c8 70deg,#c9eadf 110deg,#c7def9 150deg,#e4c8f2 180deg);filter:blur(12px);opacity:.95;pointer-events:none;}
+main{overflow:hidden;overflow-y:auto}small,footer{color:#60446e;font-weight:bold}h1{color:#48315c;text-shadow:0 1px 0 #fff9}button,input{background:#ffffff80;color:#48315c;border:1px solid #9878b266;border-radius:12px;box-shadow:0 2px 8px #6e498011}button:hover{background:#fffC;border-color:#9878b2}button:focus-visible,input:focus-visible{outline:2px solid #8056a0;outline-offset:2px}article{background:#fff9;border:1px solid #fffC;border-radius:18px;box-shadow:0 5px 18px #765b8c18}article img{display:block;margin:12px auto;box-shadow:0 3px 12px #765b8c25}article h2{color:#51366a}#notice{color:#63447b}input::placeholder{color:#695779}footer{letter-spacing:2px}
+
+/* Interactive tasseography reveal */
+.tea-cup{display:block;position:relative;width:min(100%,220px);aspect-ratio:1;margin:16px auto;padding:0;border:0;border-radius:50%;background:radial-gradient(circle,#e7d8ce 0 61%,#fff9ef 62% 70%,#d9c8df 72% 75%,#fff8ef 77%);box-shadow:0 5px 14px #63447b35;isolation:isolate;}
+.tea-cup:hover{background:radial-gradient(circle,#e7d8ce 0 61%,#fff9ef 62% 70%,#d9c8df 72% 75%,#fff8ef 77%);box-shadow:0 5px 18px #63447b55;}
+.tea-liquid{position:absolute;inset:13%;border-radius:50%;overflow:hidden;background:radial-gradient(ellipse at 35% 28%,#e3b57488,transparent 55%),repeating-conic-gradient(from 20deg,#a45b2b,#c88a45 50deg,#925020 110deg,#a45b2b 180deg);box-shadow:inset 0 0 16px #52280d88;}
+.tea-leaves{position:absolute;inset:0;border-radius:50%;}.tea-leaves i{position:absolute;width:7%;height:2.6%;border-radius:80% 15% 80% 15%;background:#482c18;box-shadow:1px 1px 2px #29160966;}
+.tea-hint{position:absolute;z-index:2;bottom:13%;left:5%;right:5%;margin:auto;width:max-content;max-width:90%;padding:6px 9px;border-radius:12px;background:#fff5e9ed;color:#503650;font-size:12px;}
+.swirling .tea-liquid{animation:tea-drain var(--swirl-time,2500ms) ease-in-out forwards;}.swirling .tea-leaves{animation:tea-spin var(--swirl-time,2500ms) cubic-bezier(.15,.65,.2,1) forwards;}.swirling .tea-hint{animation:hint-fade var(--swirl-time,2500ms) linear forwards;}
+@keyframes tea-spin{0%{transform:rotate(0)}100%{transform:rotate(900deg)}}
+@keyframes tea-drain{0%{transform:rotate(0);opacity:1}65%{opacity:1}100%{transform:rotate(360deg);opacity:0}}
+@keyframes hint-fade{0%,70%{opacity:1}100%{opacity:0}}
+.revealed{animation:fortune-reveal .45s ease-out both;}@keyframes fortune-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+button:disabled{cursor:default}nav button:disabled{opacity:.55}
+@media(prefers-reduced-motion:reduce){.swirling .tea-liquid,.swirling .tea-leaves,.swirling .tea-hint,.revealed{animation:none}}
+
+/* Midnight tie-dye palette */
+body{color:#f5edf9}
+main{background:#19132e;border:1px solid #b79ad780;box-shadow:0 12px 50px #090511b0}
+main::before{background:radial-gradient(ellipse at 12% 14%,#852d65a0 0%,transparent 48%),radial-gradient(ellipse at 86% 12%,#244b87b0 0%,transparent 45%),radial-gradient(ellipse at 85% 85%,#236b7090 0%,transparent 46%),radial-gradient(ellipse at 10% 90%,#63328cb0 0%,transparent 48%),repeating-conic-gradient(from 35deg at 48% 48%,#19132e 0deg,#63328c 35deg,#852d65 70deg,#19132e 110deg,#244b87 150deg,#19132e 180deg);filter:blur(16px);opacity:.85}
+small,footer{color:#e3c9f6}h1{color:#fff2ff;text-shadow:0 2px 12px #140a29aa}
+button,input{background:#21182ed9;color:#f8efff;border:1px solid #b79ad780;box-shadow:0 2px 8px #08051040}
+button:hover{background:#53366e;border-color:#d4b5f0}button:focus-visible,input:focus-visible{outline-color:#e1b8ff}
+article{background:#171123d9;border:1px solid #b79ad760;box-shadow:0 5px 18px #08051050}article h2{color:#eed4ff}article img{box-shadow:0 3px 12px #09051170}#notice{color:#f2d4ff}input::placeholder{color:#c7b6d6}
+.tea-cup{box-shadow:0 5px 14px #09051180}.tea-cup:hover{box-shadow:0 5px 18px #c6a1f080}
